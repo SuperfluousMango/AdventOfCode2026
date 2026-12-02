@@ -1,7 +1,7 @@
 {
-  "name": "adventofcode2021",
+  "name": "adventofcode2026",
   "version": "1.0.0",
-  "description": "Advent of Code 2021",
+  "description": "Advent of Code 2026",
   "main": "index.ts",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
